@@ -80,10 +80,6 @@ class MOPSO_CD(Algorithm):
         xl, xu = problem.bounds()
         self.v_max = self.max_velocity_rate * (xu - xl)
 
-        # Particles, velocities and personal bests are created in _initialize_infill and
-        # _initialize_advance; sampling and evaluating a population here as well would
-        # spend pop_size evaluations on a population that is then discarded.
-
     def _initialize_infill(self):
         """Initialize the population and velocities."""
         # Initialize population using sampling
